@@ -8,7 +8,7 @@ import (
 
 const (
 	autoTaskCacheCapacity = 1024
-	autoTaskCacheTTL      = 5 * time.Minute
+	autoTaskCacheTTL      = 0 //5 * time.Minute
 )
 
 type autoTaskKey struct {
